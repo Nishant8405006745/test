@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+*.DS_Store

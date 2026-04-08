@@ -1,0 +1,12 @@
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    environment:
+      CORS_ORIGINS: "http://localhost:5173"
+
+  # Frontend: run locally with `npm run dev` for hot reload, or build static:
+  # docker run -p 80:80 -v ./frontend/dist:/usr/share/nginx/html:ro nginx:alpine
